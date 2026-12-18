@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>職務経歴書 | 平田 圭佑 (Full-Stack Builder / ゲームディレクター)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="toolbar">
+    <button class="btn-print" onclick="window.print()">PDF出力 / 印刷する</button>
+  </div>
+
+  <main class="sheet">
+    <!-- Header -->
+    <header>
+      <div class="name-block">
+        <div class="subtitle">Curriculum Vitae / 職務経歴書</div>
+        <h1>平田 圭佑</h1>
+        <div class="role-tag">Full-Stack Builder / プロジェクトマネージャー / ゲームディレクター・プログラマー</div>
+      </div>
+      <div class="meta-grid">
+        <span class="meta-label">年齢・性別</span><span class="meta-val">38歳（男）※2025年時点</span>
+        <span class="meta-label">最寄り駅</span><span class="meta-val">ひばりヶ丘</span>
+        <span class="meta-label">代表法人</span><span class="meta-val">Qitzソフト（一人法人）</span>
+        <span class="meta-label">Works</span><span class="meta-val"><a href="https://qitz.co.jp/?page_id=199" target="_blank" rel="noopener">qitz.co.jp/?page_id=199</a></span>
+      </div>
+    </header>
+
+    <!-- Full-Stack Builder Highlight -->
+    <div class="highlight-box">
+      <h2>AIエージェント活用による一貫開発体制（Full-Stack Builder）</h2>
+      <p>
+        2024年〜2026年現在、<strong>Claude Code</strong> や <strong>Codex</strong> といった最新のAIエージェントを開発ワークフローの中核に組み込み、<strong>「フルスタックビルダー（Full-Stack Builder）」</strong>として単独での開発業務を推進。<strong>PM・ゲームディレクション・要件定義から、サーバー構築、データベース設計、クライアント実装（プログラムコード作成）までを1人で一貫して対応</strong>できる機動力と生産性を強みとしています。
+      </p>
+    </div>
+
+    <!-- Summary -->
+    <section>
+      <div class="sec-title">経歴要約 <span>Core Experience</span></div>
+      <div id="summary-grid" class="summary-grid"></div>
+    </section>
+
+    <!-- Skills -->
+    <section>
+      <div class="sec-title">スキル・技術スタック <span>Skills &amp; Tools</span></div>
+      <div id="skills-row" class="skills-row"></div>
+    </section>
+
+    <!-- Career History -->
+    <section>
+      <div class="sec-title">職務経歴一覧 <span>2015 – 2026</span></div>
+      <table>
+        <thead>
+          <tr>
+            <th class="col-period">期間</th>
+            <th class="col-role">プロジェクト / 役割</th>
+            <th class="col-detail">主な業務内容</th>
+            <th class="col-tech">使用技術・環境</th>
+          </tr>
+        </thead>
+        <tbody id="career-tbody"></tbody>
+      </table>
+    </section>
+
+    <!-- Selected Works from Qitz Software -->
+    <section>
+      <div class="sec-title">代表法人（Qitzソフト）主な制作事例 <span>Works (qitz.co.jp)</span></div>
+      <div id="works-grid" class="works-grid"></div>
+    </section>
+
+    <footer>
+      ※ 本経歴書は2025年職務経歴書・Qitzソフト公式Worksページ・2026年最新開発体制をもとに作成。
+    </footer>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+[
+  {
+    "category": "Switchパブリッシング協力",
+    "title": "『違う冬のぼくら』",
+    "description": "講談社の2人プレイ専用パズルアドベンチャーのSwitchパブリッシング協力"
+  },
+  {
+    "category": "Switch移植",
+    "title": "『NEEDY GIRL OVERDOSE』",
+    "description": "Steam配信アドベンチャーゲームのSwitch移植周りの実装協力"
+  },
+  {
+    "category": "制作協力",
+    "title": "『OU』",
+    "description": "Nintendo Switch / PC（Steam）向けゲームの制作協力（幸田御魚×room6×ジー・モード）"
+  },
+  {
+    "category": "メタバース開発",
+    "title": "YAMAHA受託 ボイスロイド・メタバース",
+    "description": "ボクセル空間でのDJライブおよびボイスチャット機能を実装"
+  },
+  {
+    "category": "アーケード移植 / Steam移植",
+    "title": "『Levels』 / 『Favo!+』",
+    "description": "NESiCAxLive2へのアーケード移植、スマホアプリのSteam移植を受託"
+  },
+  {
+    "category": "アプリ開発 / 自社ゲーム",
+    "title": "『シャカイプラス』 / 『アヴェ・クラシック』他",
+    "description": "正進社公式学習アプリ、漫画家コラボアプリ、自社脱出ADV・パズルゲーム等"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  { "label": "Claude Code", "ai": true },
+  { "label": "Codex", "ai": true },
+  { "label": "AIエージェント駆動開発", "ai": true },
+  { "label": "Unity (10年)", "ai": false },
+  { "label": "C#", "ai": false },
+  { "label": "PlayStation 4 / 5 移植", "ai": false },
+  { "label": "Nintendo Switch / Switch2 移植", "ai": false },
+  { "label": "Steam 移植・開発", "ai": false },
+  { "label": "アーケード (NESiCAxLive2)", "ai": false },
+  { "label": "サーバー構築・DB設計", "ai": false },
+  { "label": "Photon Network (リアルタイム通信)", "ai": false },
+  { "label": "uGUI / WebView", "ai": false },
+  { "label": "要件定義・PM・ディレクション", "ai": false }
+]

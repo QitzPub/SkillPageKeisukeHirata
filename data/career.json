@@ -1,0 +1,100 @@
+[
+  {
+    "period": "2024年 〜 2026年現在",
+    "title": "フルスタックビルダー開発",
+    "badge": "AI駆動・単独一貫",
+    "badgeAi": true,
+    "tasks": [
+      "Claude Code・Codex等の最新AIエージェントを活用し、フルスタックビルダーとして単独で開発業務を実施",
+      "PM・ゲームディレクター・設計からサーバー構築、コード実装までを1人で一貫対応"
+    ],
+    "tech": ["Claude Code / Codex", "Unity / C#", "サーバー構築全般"]
+  },
+  {
+    "period": "2025年6月 〜 2025年9月",
+    "title": "Switch2向け アクションパズル移植",
+    "badge": "ディレクター / 監修",
+    "badgeAi": false,
+    "tasks": [
+      "プロジェクトのディレクター・プログラマ監修として稼働",
+      "Switch移植における各種プラグイン組み込み、制作・スケジュール監修"
+    ],
+    "tech": ["C# / Unity", "Nintendo Switch"]
+  },
+  {
+    "period": "2023年10月 〜 2025年2月",
+    "title": "Steam発売中ゲームのPS4・PS5移植",
+    "badge": "ディレクター / 監修",
+    "badgeAi": false,
+    "tasks": [
+      "プロジェクトのディレクター・プログラマ監修として稼働",
+      "PlayStation移植における各種プラグイン組み込み、制作・スケジュール監修"
+    ],
+    "tech": ["C# / Unity", "PS4 / PS5"]
+  },
+  {
+    "period": "2022年8月 〜 2023年10月",
+    "title": "Steam / Switch アドベンチャー開発",
+    "badge": "ディレクター / 監修",
+    "badgeAi": false,
+    "tasks": [
+      "システム設計・要件定義・ゲーム仕様設計を担当",
+      "プログラマ監修および制作スケジュールの監修"
+    ],
+    "tech": ["C# / Unity", "Steam / Switch"]
+  },
+  {
+    "period": "2022年4月 〜 2022年8月",
+    "title": "Steam発売中ゲームのSwitch移植",
+    "badge": "ディレクター / 監修",
+    "badgeAi": false,
+    "tasks": [
+      "Switch移植における各種プラグインの組み込みを担当",
+      "ディレクター・プログラマ監修、制作スケジュール監修"
+    ],
+    "tech": ["C# / Unity", "Nintendo Switch"]
+  },
+  {
+    "period": "2020年9月 〜 2022年3月",
+    "title": "大手出版会社向け 学習アプリ開発",
+    "badge": "開発Mgr / リーダー",
+    "badgeAi": false,
+    "tasks": [
+      "システム設計・要件定義・サーバーサイドのユーザー情報DB設計および制作納品"
+    ],
+    "tech": ["C# / Unity", "DB・サーバー設計"]
+  },
+  {
+    "period": "2020年2月 〜 2020年8月",
+    "title": "大手芸能プロダクション向けソシャゲ",
+    "badge": "開発マネージャー",
+    "badgeAi": false,
+    "tasks": [
+      "有名漫画家コラボの放置・育成ゲームのシステム設計・要件定義・仕様設計",
+      "外注デザイナー4名のマネジメントおよび制作納品"
+    ],
+    "tech": ["C# / Unity"]
+  },
+  {
+    "period": "2017年10月 〜 2020年2月",
+    "title": "アーケードゲーム開発・ディレクション",
+    "badge": "開発Mgr / リードPG",
+    "badgeAi": false,
+    "tasks": [
+      "開発マネージャー・リードプログラマとしてプロジェクトを管理",
+      "タイトー NESiCAxLive2 向けアーケードゲームの開発・運用"
+    ],
+    "tech": ["C# / Unity", "NESiCAxLive2"]
+  },
+  {
+    "period": "2015年1月 〜 2017年9月",
+    "title": "ソーシャルゲーム 画面作成",
+    "badge": "リードエンジニア",
+    "badgeAi": false,
+    "tasks": [
+      "Unity・uGUIを用いた2Dソシャゲ各画面・モデル設計および開発",
+      "Photon Networkを用いたリアルタイムマルチプレイ対戦の実装"
+    ],
+    "tech": ["C# / Unity", "uGUI / Photon"]
+  }
+]
