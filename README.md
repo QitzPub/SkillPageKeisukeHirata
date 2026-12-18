@@ -1,0 +1,2 @@
+# SkillPageKeisukeHirata
+平田圭佑の職務経歴とスキルシート
